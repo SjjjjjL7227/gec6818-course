@@ -1,0 +1,16 @@
+*.o
+*.ko
+*.mod.c
+*.cmd
+.*.cmd
+Module.symvers
+modules.order
+*.d
+a.out
+build/
+*.swp
+*.swo
+.vscode/
+*.vmdk
+*.iso
+*.tar.gz
